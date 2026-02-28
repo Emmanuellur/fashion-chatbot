@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: #f4efe9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+    padding: 20px;
+}
+
+.chat-card {
+    background: #ffffff;
+    border-radius: 25px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.06);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    height: 650px;
+}
+
+.chat-header {
+    padding: 30px 25px;
+    text-align: center;
+    background: linear-gradient(135deg, #d8c7b6, #c4b09d);
+    color: #ffffff;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+}
+
+.chat-header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.chat-header p {
+    font-size: 13px;
+    opacity: 0.9;
+    margin-top: 8px;
+    letter-spacing: 1px;
+}
+
+
+.chat-box {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+    background: #faf7f3;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.user-message {
+    align-self: flex-end;
+    background: #a88f78;
+    color: white;
+    padding: 12px 16px;
+    border-radius: 20px 20px 5px 20px;
+    max-width: 75%;
+    font-size: 14px;
+}
+
+.bot-message {
+    align-self: flex-start;
+    background: #efe6dc;
+    color: #3b3b3b;
+    padding: 12px 16px;
+    border-radius: 20px 20px 20px 5px;
+    max-width: 75%;
+    font-size: 14px;
+}
+
+.input-area {
+    display: flex;
+    padding: 15px;
+    background: white;
+    border-top: 1px solid #eee;
+}
+
+.input-area input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 20px;
+    border: 1px solid #ddd;
+    outline: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.input-area input:focus {
+    border-color: #c9b8a6;
+}
+
+.input-area button {
+    margin-left: 10px;
+    padding: 12px 18px;
+    border-radius: 20px;
+    border: none;
+    background: #c9b8a6;
+    color: white;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.input-area button:hover {
+    background: #b5a28e;
+}
+
+/* Scrollbar */
+.chat-box::-webkit-scrollbar {
+    width: 6px;
+}
+
+.chat-box::-webkit-scrollbar-thumb {
+    background: #d8cfc5;
+    border-radius: 10px;
+}
+.typing {
+    font-style: italic;
+    font-size: 14px;
+    color: #8a7f72;
+    margin: 8px 0;
+    animation: blink 1.2s infinite;
+}
+
+@keyframes blink {
+    0% { opacity: 0.4; }
+    50% { opacity: 1; }
+    100% { opacity: 0.4; }
+}

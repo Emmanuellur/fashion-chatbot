@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>StyleMuse | Fashion Assistant</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+    <div class="container">
+        <div id="typing" class="typing" style="display:none;">
+   StyleMuse is thinking...
+</div>
+
+
+        <div class="chat-card">
+
+            <div class="chat-header">
+                <h1>StyleMuse</h1>
+                <p>Your Personal Fashion Assistant</p>
+            </div>
+
+            <div id="chatBox" class="chat-box">
+                <div class="bot-message">
+                    Hi 👋 Tell me what you're wearing or where you're going — let’s style you.
+                </div>
+            </div>
+
+            <div class="input-area">
+                <input 
+                    type="text" 
+                    id="userInput" 
+                    placeholder="Ask me anything about fashion..."
+                    onkeydown="if(event.key === 'Enter') handleSend()"
+                >
+                <button onclick="handleSend()">Send</button> 
+                
+                <button type="button" onclick="clearChat()">Reset</button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="FashionBot.js"></script>
+</body>
+</html>
